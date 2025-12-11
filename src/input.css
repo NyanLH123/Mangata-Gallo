@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer components {
+    .header {
+        @apply top-0 flex justify-between mt-4 px-6 items-center
+    }
+    .nav {
+        @apply flex gap-x-12 px-6 items-center
+    }
+    .btn {
+        @apply bg-[#1A237E] text-white py-2 px-6 rounded-md 
+    }
+    .btn-animated {
+        @apply transition duration-300 ease-out; 
+        @apply transform translate-y-0 shadow-md;
+    }
+    .btn-animated:hover {
+        @apply -translate-y-1 shadow-xl;
+    }
+}
+
