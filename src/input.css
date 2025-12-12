@@ -1,21 +1,31 @@
 @import "tailwindcss";
 
 @layer components {
-    .header {
-        @apply top-0 flex justify-between mt-4 px-6 items-center
-    }
-    .nav {
-        @apply flex gap-x-12 px-6 items-center
-    }
-    .btn {
-        @apply bg-[#1A237E] text-white py-2 px-6 rounded-md 
-    }
-    .btn-animated {
-        @apply transition duration-300 ease-out; 
-        @apply transform translate-y-0 shadow-md;
-    }
-    .btn-animated:hover {
-        @apply -translate-y-1 shadow-xl;
-    }
+  .header {
+    @apply absolute inset-x-0 top-0 flex justify-between py-4 px-6 items-center dark:text-white z-50;
+  }
+  .nav {
+    @apply flex gap-x-12 px-6 items-center;
+  }
+  .btn {
+    @apply bg-indigo-500 text-white py-2 px-6 rounded-md shadow-md;
+    @apply transition duration-300 ease-in-out;
+  }
+  .btn:hover {
+    @apply bg-indigo-700;
+    @apply transform scale-105;
+  }
+  .btn-animated {
+    @apply transition duration-300 ease-out;
+    @apply transform translate-y-0 shadow-md;
+  }
+  .btn-animated:hover {
+    @apply -translate-y-1 shadow-xl;
+  }
+  .badge {
+    @apply rounded-full text-gray-400 ring-1 ring-white/10 py-1 px-4;
+  }
+  .badge:hover {
+    @apply ring-white/20;
+  }
 }
-
