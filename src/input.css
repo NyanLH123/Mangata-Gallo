@@ -28,4 +28,32 @@
   .badge:hover {
     @apply ring-white/20;
   }
+  .highlight {
+    @apply text-base text-indigo-500 font-semibold;
+  }
+  .liquid-glass {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-[0_8px_32px_0_rgba(31,38,135,0.37)];
+  }
+  .glim-aura {
+    @apply absolute inset-0 rounded-xl pointer-events-none;
+    box-shadow: 0 0 20px 2px rgba(6, 182, 212, 0.3);
+    border: 1px solid rgba(6, 182, 212, 0.4);
+  }
+  .shimmer-text {
+    @apply bg-gradient-to-r from-[#22d3ee] via-[#3b82f6] to-[#a855f7];
+    @apply bg-clip-text text-transparent;
+
+    background-size: 200% 100%;
+    animation: shimmer 6s ease-in-out infinite;
+  }
+
+  @keyframes shimmer {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
 }
